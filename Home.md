@@ -42,4 +42,3 @@
     wheelView.setTextSize(24f,true);
     //more...
 ```
-### 方法和属性（Methods and Attributes）
