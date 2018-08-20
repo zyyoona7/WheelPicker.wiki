@@ -1,10 +1,5 @@
 方法和属性说明以及默认值
 
-<style>
-table th:first-of-type {  #first表示表格第一列
-    width: 100px; # 可使用%比例
-}
-</style>
 | 方法名 | 对应的属性名 | 说明    | 默认值 |
 |:----  |:-----------|:-------|:----  |
 |setSoundEffect(boolean isSoundEffect)|无|设置音效开关|false|
