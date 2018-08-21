@@ -4,6 +4,10 @@
     - 规范命名，将方法名和属性名保持一致命名
     - 增加绘制选中区域，设置选中区域颜色
     - 修复单次滑动 onItemSelected() 可能执行两次的问题
+    - 修改 mCurrentItemPosition 为 mSelectedItemPosition，并同时修改了对应的 getter/setter 方法及属性名
+    - 增加 getItemData(int position) 方法：获取指定 position 的数据
+    - 增加 getSelectedItemData() 方法：获取当前选中的item数据
+    - 增加 setIntegerNeedFormat(String integerFormat) 方法：同时设置 isIntegerNeedFormat=true 和 mIntegerFormat=integerFormat 两个属性
 
 - **2018/08/20 发布 1.0.0 版本**
     - 泛型设置数据类型
