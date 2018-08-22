@@ -10,6 +10,7 @@
     - 增加 setIntegerNeedFormat(String integerFormat) 方法：同时设置 isIntegerNeedFormat=true 和 mIntegerFormat=integerFormat 两个属性
     - 修改 mSelectedItemColor 为 mSelectedItemTextColor，并同时修改了对应的 getter/setter 方法名
     - 修改 setSelectedItemPosition(int position) 默认不开启平滑滚动
+    - 修复 setSelectedItemPosition() 不开启平滑滚动时，未保存当前选中下标
 
 - **2018/08/20 发布 1.0.0 版本**
     - 泛型设置数据类型
