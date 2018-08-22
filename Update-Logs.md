@@ -11,6 +11,7 @@
     - 修改 mSelectedItemColor 为 mSelectedItemTextColor，并同时修改了对应的 getter/setter 方法名
     - 修改 setSelectedItemPosition(int position) 默认不开启平滑滚动
     - 修复 setSelectedItemPosition() 不开启平滑滚动时，未保存当前选中下标
+    - 修复更新数据时，mSelectedItemPosition 越界的情况
 
 - **2018/08/20 发布 1.0.0 版本**
     - 泛型设置数据类型
